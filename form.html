@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700;900&family=Zen+Old+Mincho:wght@400;500;600;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/reset.css">
+    <link rel="stylesheet" href="./CSS/form-style.css">
+    <title>予約フォーム</title>
+    <link rel="icon" href="image/favicon.ico">
+</head>
+
+<body id="body">
+    <header>
+        <div class="wrapper">
+            <a href="index.html"><img src="./image/logo.png" alt="リカレントツーリズムのロゴマーク"></a>
+            <nav>
+                <ul>
+                    <li><a href="./index.html">トップ</a></li>
+                    <li><a href="./index.html#concept">コンセプト</a></li>
+                    <li><a href="./index.html#contents">ツアー内容</a></li>
+                    <li><a href="./index.html#map">目的地</a></li>
+                    <li><a href="./index.html#schedule">スケジュール</a></li>
+                    <li><a href="./index.html#price">料金</a></li>
+                    <li><a href="./index.html#question">よくある質問</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="ham-btn" class="btn">
+            <span class="line-top"></span>
+            <span class="line-bottom"></span>
+        </div>
+        <div class="menu-back"></div>
+    </header>
+
+    <main>
+        <div class="title">
+            <h1>ご予約フォーム</h1>
+        </div>
+        <div class="form-area">
+            <form>
+                <p>
+                    <label for="user_lastname">代表者様 お名前</label>
+                    <input type="text" id="user_lastname" name="user_lastname" placeholder="例）安藤晴子">
+
+                </p>
+
+                <p>
+                    <label for="user_lastname_kana">代表者様 フリガナ</label>
+                    <input type="text" id="user_lastname_kana" name="user_lastname_kana" placeholder="例）アンドウハルコ">
+                </p>
+
+                <p>
+                    <label for="guest_lastname">同行者様 お名前</label>
+                    <input type="text" id="guest_lastname" name="guest_lastname" placeholder="例）安藤俊彰">
+                </p>
+
+                <p>
+                    <label for="guest_lastname_kana">同行者様 フリガナ</label>
+                    <input type="text" id="guest_lastname_kana" name="guest_lastname_kana" placeholder="例）アンドウトシアキ">
+                </p>
+
+                <p>
+                    <label for="postal_code">郵便番号</label>
+                    <input type="text" id="postal_code" name="postal_code" placeholder="例）1234567">
+                </p>
+                <p>
+                    <label for="address">住所</label>
+                    <input type="text" id="address" name="address">
+                </p>
+                <p>
+                    <label for="tel">電話番号</label>
+                    <input type="tel" id="tel" name="tel">
+                </p>
+                <p>
+                    <label for="email">メールアドレス</label>
+                    <input type="email" id="email" name="email">
+                </p>
+                <p>
+                    <label for="days">参加日程</label>
+                    <select name="days" id="days">
+                        <option value="">参加日程を選択してください　▽</option>
+                        <option value="July">7月</option>
+                        <option value="August">8月</option>
+                        <option value="September">9月</option>
+                    </select>
+                </p>
+                <div class="lunch-chack">
+                    <label for="lunch-box">舟下りお弁当の予約</label>
+                    <div class="manu-choice">
+                        <select name="lunch-box" id="lunch-box">
+                            <option value="">１人目のお弁当　▽</option>
+                            <option value="June">なし</option>
+                            <option value="July">山形和牛ステーキ弁当4,500円（税込）</option>
+                            <option value="August">庄内豚焼肉弁当2,600円（税込）
+                            </option>
+                            <option value="July">竹かご弁当1,800円（税）</option>
+                        </select>
+                        <select name="lunch-box2" id="lunch-box2">
+                            <option value="">２人目のお弁当　▽</option>
+                            <option value="June">なし</option>
+                            <option value="July">山形和牛ステーキ弁当4,500円（税込）</option>
+                            <option value="August">庄内豚焼肉弁当2,600円（税込）
+                            </option>
+                            <option value="July">竹かご弁当1,800円（税）</option>
+                        </select>
+                    </div>
+                </div>
+                <p>
+                    <label for="menu">夕食のオプション</label>
+                    <select name="menu" id="menu">
+                        <option value="">オプションの選択をしてください　▽</option>
+                        <option value="June">なし（通常メニュー）</option>
+                        <option value="July">ステーキ一人前（+3,000円）</option>
+                        <option value="August">ステーキ二人前（+6,000円）</option>
+                    </select>
+                </p>
+                <div>
+                    <p class="pll">個人情報取扱同意のご確認</p>
+                    <div class="wrap">
+                        <label class="checkbox">
+                            <input type="checkbox" name="privacy">
+                            <div>
+                                <span>
+                                    プライバシーポリシーを確認の上、同意します。<br>
+                                </span>
+                                <a href="./privacy-policy.html" target="_blank">プライバシーポリシーはこちら</a>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                <p id="cancel-box">
+                    <label class="checkbox">
+                        <input type="checkbox" name="privac3">
+                        <span>キャンセルポリシーを確認の上、同意します。</span>
+                    </label>
+                    <span id="cancel">　キャンセルポリシーはこちら
+                    </span>
+                </p>
+                <p class="cancel-pol">
+                    <span>【キャンセルポリシー】</span><br>
+                    キャンセル料は下記の通りとなります。<br>
+                    ・21日前まで：無料（取消料なし）<br>
+                    ・20日前～8日前：旅行代金の20％<br>
+                    ・7日前～2日前：旅行代金の30％<br>
+                    ・前日：旅行代金の40％<br>
+                    ・当日・旅行開始後・無連絡：旅行代金の100％
+                </p>
+                <p>
+                    <label class="checkbox">
+                        <input type="checkbox" name="privac3">
+                        <span>
+                            旅行手配の範囲内で第三者（運送・宿泊機関・保険会社等）にご入力いただいた個人情報を提供することに同意します。
+                        </span>
+                    </label>
+                </p>
+                <p>
+                    <input type="submit" value="送信">
+                </p>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <small>© リカレントツーリズム</small>
+    </footer>
+    <script src="./javascript/form-script.js"></script>
+    <script src="./javascript/menu.js"></script>
+</body>
+
+</html>
