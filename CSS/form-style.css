@@ -52,6 +52,11 @@ header {
         color: #FFF;
         gap: 32px;
     }
+
+    nav li:hover {
+        background-color: #325E55;
+        transform: scale(1.05);
+    }
 }
 
 main {

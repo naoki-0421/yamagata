@@ -65,7 +65,11 @@ header {
         display: flex;
         color: #FFF;
         gap: 32px;
+    }
 
+    nav li:hover {
+        background-color: #325E55;
+        transform: scale(1.05);
     }
 
     h1 img {
@@ -114,9 +118,9 @@ header {
     text-shadow: 2px 2px #43434370;
 }
 
-
-
-
+.display .reservation-btn:hover {
+    transform: scale(1.1);
+}
 
 .display .top-btn {
     position: fixed;
@@ -140,7 +144,7 @@ header {
     opacity: 1;
     transition: opacity 500ms ease;
     z-index: 1;
-    transform: scale(70%);
+    transform: scale(0.7);
 
     p {
         top: -10%;
@@ -155,6 +159,10 @@ header {
         transform: rotate(-45deg);
         margin-bottom: 5px;
     }
+}
+
+.display .top-btn:hover {
+    transform: scale(0.8);
 }
 
 #concept {

@@ -47,6 +47,11 @@ header {
         color: #FFF;
         gap: 32px;
     }
+
+    nav li:hover {
+        background-color: #325E55;
+        transform: scale(1.05);
+    }
 }
 
 main {
@@ -94,6 +99,16 @@ main {
         top: 100px;
         right: 30px;
     }
+
+    .reservation-btn:hover {
+        transform: scale(1.1);
+    }
+
+
+    .reservation-btn:hover {
+        transform: scale(1.1);
+    }
+
 
     .reservation-btn-sp {
         display: none;
